@@ -771,39 +771,6 @@ legend{font-size:19px;font-weight:700;padding:0;margin-bottom:10px}
   </div>
 </section>
 
-<!-- 실시간 작업 현황 -->
-<section class="sec bg-soft" id="live">
-  <div class="wrap live">
-    <div class="live-txt">
-      <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
-      <h2 class="h2">실시간 작업 현황</h2>
-      <p class="lead">지금 이 순간에도 수도권 곳곳에서<br>막힌 배관을 뚫고 있습니다.</p>
-      <div class="counts">
-        <div class="count"><span>오늘 접수</span><strong class="num">32<small>건</small></strong></div>
-        <div class="count done"><span>작업 완료</span><strong class="num">29<small>건</small></strong></div>
-      </div>
-      <a class="btn btn-b" href="#booking">나도 출동 요청하기 →</a>
-    </div>
-    <div class="board">
-      <div class="board-h">
-        <strong><span class="dot dot-y" aria-hidden="true"></span>출동 상황판</strong>
-        <span class="board-h-r"><span class="sample">예시 데이터</span><span class="clock" id="clock">--:--:--</span></span>
-      </div>
-      <div class="job-head" aria-hidden="true"><span>지역</span><span>작업 내용</span><span>상태</span><span>시간</span></div>
-      <div class="jobs" id="jobs">
-        <div class="job"><span class="job-area">인천 남동구 만수동</span><span class="job-work">변기 막힘</span><span class="job-st"><span class="chip st-done">작업완료</span></span><span class="job-time">방금 전</span></div>
-        <div class="job"><span class="job-area">서울 강서구 화곡동</span><span class="job-work">싱크대 막힘</span><span class="job-st"><span class="chip st-work">작업중</span></span><span class="job-time">8분 전</span></div>
-        <div class="job"><span class="job-area">경기 부천시 중동</span><span class="job-work">하수구 막힘</span><span class="job-st"><span class="chip st-go">출동중</span></span><span class="job-time">12분 전</span></div>
-        <div class="job"><span class="job-area">인천 부평구 산곡동</span><span class="job-work">악취 제거</span><span class="job-st"><span class="chip st-done">작업완료</span></span><span class="job-time">25분 전</span></div>
-        <div class="job"><span class="job-area">경기 시흥시 정왕동</span><span class="job-work">누수 탐지</span><span class="job-st"><span class="chip st-work">작업중</span></span><span class="job-time">31분 전</span></div>
-        <div class="job"><span class="job-area">서울 구로구 개봉동</span><span class="job-work">세탁실 배수구</span><span class="job-st"><span class="chip st-done">작업완료</span></span><span class="job-time">46분 전</span></div>
-        <div class="job"><span class="job-area">인천 연수구 송도동</span><span class="job-work">변기 막힘</span><span class="job-st"><span class="chip st-recv">접수완료</span></span><span class="job-time">1시간 전</span></div>
-      </div>
-      <p class="board-note">개인정보 보호를 위해 지역은 동 단위까지만 표시됩니다.</p>
-    </div>
-  </div>
-</section>
-
 <!-- 시공 사례 -->
 <section class="sec cases-sec" id="cases">
   <div class="wrap cases-wrap">
@@ -973,6 +940,39 @@ legend{font-size:19px;font-weight:700;padding:0;margin-bottom:10px}
       <article class="review card" data-tag="악취 제거"><div class="rv-top"><span class="stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span><span class="sample-y">샘플 후기</span></div><span class="rv-tag">악취 제거</span><strong class="rv-t">“욕실 냄새가 거짓말처럼 사라졌어요”</strong><p>몇 달째 하수구 냄새 때문에 고생했는데 원인을 찾아서 막아주셨어요. 왜 냄새가 났는지 설명도 쉽게 해주셨습니다.</p><div class="rv-who"><span class="avatar">최</span><span><b>최○○ 고객님</b><small>인천 부평구 · 아파트</small></span></div></article>
       <article class="review card" data-tag="누수 탐지"><div class="rv-top"><span class="stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span><span class="sample-y">샘플 후기</span></div><span class="rv-tag">누수 탐지</span><strong class="rv-t">“아랫집 누수 원인을 정확히 찾았어요”</strong><p>아랫집 천장에 물이 샌다고 해서 걱정이 많았는데, 장비로 새는 위치를 정확히 찾아주셔서 불필요한 공사를 하지 않았어요.</p><div class="rv-who"><span class="avatar">정</span><span><b>정○○ 고객님</b><small>경기 시흥시 · 아파트</small></span></div></article>
       <article class="review card" data-tag="하수구 막힘"><div class="rv-top"><span class="stars" role="img" aria-label="별점 5점 만점에 5점">★★★★★</span><span class="sample-y">샘플 후기</span></div><span class="rv-tag">하수구 막힘</span><strong class="rv-t">“식당 영업 전에 해결해 주셨어요”</strong><p>주방 바닥 배수구가 역류해서 영업을 못 할 뻔했는데 새벽에 와서 고압세척으로 뚫어주셨어요. 덕분에 정상 영업했습니다.</p><div class="rv-who"><span class="avatar">강</span><span><b>강○○ 사장님</b><small>서울 구로구 · 식당</small></span></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 실시간 작업 현황 -->
+<section class="sec bg-soft" id="live">
+  <div class="wrap live">
+    <div class="live-txt">
+      <span class="live-tag"><span class="dot" aria-hidden="true"></span>LIVE</span>
+      <h2 class="h2">실시간 작업 현황</h2>
+      <p class="lead">지금 이 순간에도 수도권 곳곳에서<br>막힌 배관을 뚫고 있습니다.</p>
+      <div class="counts">
+        <div class="count"><span>오늘 접수</span><strong class="num">32<small>건</small></strong></div>
+        <div class="count done"><span>작업 완료</span><strong class="num">29<small>건</small></strong></div>
+      </div>
+      <a class="btn btn-b" href="#booking">나도 출동 요청하기 →</a>
+    </div>
+    <div class="board">
+      <div class="board-h">
+        <strong><span class="dot dot-y" aria-hidden="true"></span>출동 상황판</strong>
+        <span class="board-h-r"><span class="sample">예시 데이터</span><span class="clock" id="clock">--:--:--</span></span>
+      </div>
+      <div class="job-head" aria-hidden="true"><span>지역</span><span>작업 내용</span><span>상태</span><span>시간</span></div>
+      <div class="jobs" id="jobs">
+        <div class="job"><span class="job-area">인천 남동구 만수동</span><span class="job-work">변기 막힘</span><span class="job-st"><span class="chip st-done">작업완료</span></span><span class="job-time">방금 전</span></div>
+        <div class="job"><span class="job-area">서울 강서구 화곡동</span><span class="job-work">싱크대 막힘</span><span class="job-st"><span class="chip st-work">작업중</span></span><span class="job-time">8분 전</span></div>
+        <div class="job"><span class="job-area">경기 부천시 중동</span><span class="job-work">하수구 막힘</span><span class="job-st"><span class="chip st-go">출동중</span></span><span class="job-time">12분 전</span></div>
+        <div class="job"><span class="job-area">인천 부평구 산곡동</span><span class="job-work">악취 제거</span><span class="job-st"><span class="chip st-done">작업완료</span></span><span class="job-time">25분 전</span></div>
+        <div class="job"><span class="job-area">경기 시흥시 정왕동</span><span class="job-work">누수 탐지</span><span class="job-st"><span class="chip st-work">작업중</span></span><span class="job-time">31분 전</span></div>
+        <div class="job"><span class="job-area">서울 구로구 개봉동</span><span class="job-work">세탁실 배수구</span><span class="job-st"><span class="chip st-done">작업완료</span></span><span class="job-time">46분 전</span></div>
+        <div class="job"><span class="job-area">인천 연수구 송도동</span><span class="job-work">변기 막힘</span><span class="job-st"><span class="chip st-recv">접수완료</span></span><span class="job-time">1시간 전</span></div>
+      </div>
+      <p class="board-note">개인정보 보호를 위해 지역은 동 단위까지만 표시됩니다.</p>
     </div>
   </div>
 </section>
